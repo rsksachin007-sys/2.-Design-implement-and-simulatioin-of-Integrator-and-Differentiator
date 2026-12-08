@@ -63,24 +63,33 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="835" alt="image" src="https://github.com/user-attachments/assets/17378791-2e04-413a-bfca-c722269cd896" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1121" alt="image" src="https://github.com/user-attachments/assets/62c7c50c-c289-4f47-90d9-9c3af5163cad" />
+<img width="1237" height="899" alt="image" src="https://github.com/user-attachments/assets/73704d67-0ea6-4b15-861c-3d3ccfb12a98" />
 
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b3619777-610d-4473-b33d-f634e3cf3109" />
 
   **TABULATION:**
- 
+ <img width="1356" height="589" alt="image" src="https://github.com/user-attachments/assets/28652e8d-9f03-4a4a-8231-099102a03ad1" />
 
-**MODEL CALCULATION:**
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="1269" alt="image" src="https://github.com/user-attachments/assets/658888ff-1318-4130-8a6f-29d35d84d787" />
 
   **MODEL GRAPH:**
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d508f63e-8c53-4107-aaac-b48187bf0d7d" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a8dd53ed-7c4a-4a1f-b73d-f8da2cf83c13" />
 
   **TABULATION:**
+<img width="1599" height="706" alt="image" src="https://github.com/user-attachments/assets/6778c04a-f5d1-42cd-89c5-2e54d9136d4f" />
 
  
 
@@ -95,7 +104,15 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+
+<img width="720" height="911" alt="image" src="https://github.com/user-attachments/assets/ce0b5ef0-734b-4e6b-b525-028f4031c7be" />
+<img width="716" height="937" alt="image" src="https://github.com/user-attachments/assets/8f512ae2-f330-4873-8217-25221fbaec10" />
+<img width="720" height="930" alt="image" src="https://github.com/user-attachments/assets/c5863cf0-f483-4982-b135-f85c19b4d0b0" />
+<img width="720" height="997" alt="image" src="https://github.com/user-attachments/assets/f70ab0ce-0a5b-4e39-8c66-eac3941112e9" />
+<img width="720" height="856" alt="image" src="https://github.com/user-attachments/assets/a80ef58e-19b8-4dc6-945a-47bc8a2aeb69" />
+<img width="720" height="1029" alt="image" src="https://github.com/user-attachments/assets/e11c47b6-5961-4812-8f8c-92fd553be2c4" />
+<img width="720" height="1020" alt="image" src="https://github.com/user-attachments/assets/a4671745-ba70-4cd1-8132-7be9fb616d9c" />
+
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
